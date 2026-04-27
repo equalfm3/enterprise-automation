@@ -1,0 +1,48 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is entered into as of January 1, 2024
+("Effective Date") by and between:
+
+Party A: Acme Corp, a Delaware corporation ("Provider")
+Party B: Beta LLC, a New York limited liability company ("Client")
+
+1. SERVICES
+   Provider shall deliver enterprise automation software and related
+   consulting services as described in Exhibit A.
+
+2. TERM
+   This Agreement shall commence on the Effective Date and continue
+   for a period of 24 months ("Initial Term"), unless terminated
+   earlier in accordance with Section 7.
+
+3. COMPENSATION
+   Client shall pay Provider a total of $500,000 for the Initial Term,
+   payable in quarterly installments of $62,500.
+
+4. CONFIDENTIALITY
+   Each party agrees to maintain the confidentiality of all proprietary
+   information disclosed by the other party during the term of this Agreement.
+
+5. INTELLECTUAL PROPERTY
+   All intellectual property developed under this Agreement shall be
+   owned by Provider, with a perpetual license granted to Client.
+
+6. LIABILITY
+   Neither party shall be liable for indirect, incidental, or
+   consequential damages arising from this Agreement.
+
+7. TERMINATION
+   Either party may terminate this Agreement with 90 days written notice.
+   Early termination fees may apply as specified in Exhibit B.
+
+8. GOVERNING LAW
+   This Agreement shall be governed by the laws of the State of Delaware.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the
+Effective Date.
+
+Provider: Acme Corp          Client: Beta LLC
+By: ___________________      By: ___________________
+Name: John Smith             Name: Jane Doe
+Title: CEO                   Title: CTO
+Date: January 1, 2024        Date: January 1, 2024

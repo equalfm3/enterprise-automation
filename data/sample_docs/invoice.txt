@@ -1,0 +1,27 @@
+INVOICE #INV-2024-001
+
+From: Acme Corp
+      123 Business Ave
+      San Francisco, CA 94105
+
+To:   Beta LLC
+      456 Commerce St
+      New York, NY 10001
+
+Date: March 15, 2024
+Due:  April 15, 2024
+
+Description                  Qty    Unit Price    Total
+---------------------------------------------------------
+Widget A - Standard          10     $125.00       $1,250.00
+Gadget B - Premium           5      $299.00       $1,495.00
+Consulting - Setup           8 hrs  $150.00       $1,200.00
+
+---------------------------------------------------------
+Subtotal:                                         $3,945.00
+Tax (8.5%):                                       $335.33
+Total:                                            $4,280.33
+
+Payment Terms: Net 30
+Bank: First National Bank
+Account: XXXX-XXXX-1234
